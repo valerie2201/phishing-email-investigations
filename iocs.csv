@@ -1,0 +1,18 @@
+case,type,value,note
+1,domain,access-accsecurity[.]com,From domain impersonating Microsoft
+1,email,solutionteamrecognizd02@gmail[.]com,Reply-To and mailto target
+1,domain,voluptasjnqww[.]co[.]uk,Return-Path domain
+1,ip,89[.]144[.]9[.]90,Sending server
+2,domain,olloum[.]com,From domain impersonating Microsoft
+2,url,hxxps://fls-a2a255fc-0469-447c-9b79-015b96ace6b1[.]laravel[.]cloud/attention!xxk[.]html,Credential harvesting page
+2,ip,154[.]194[.]50[.]125,Original sender before Gmail relay
+3,domain,techdevelopments[.]co,From domain impersonating Docusign
+3,domain,em9501[.]techdevelopments[.]co,Return-Path domain
+3,url,hxxps://u42131177[.]ct[.]sendgrid[.]net/ls/click,Click-tracker hiding final page
+4,domain,daywork123[.]co[.]uk,From domain (fake invoice)
+4,domain,ankofort[.]com,Link domain
+4,url,hxxps://ankofort[.]com/start[.]php,Fake invoice download
+5,domain,moxanoiyp9rz9ffdpqi7nfynstkh[.]com,Random From domain impersonating Netflix
+5,domain,freediving[.]academy,Return-Path domain
+5,domain,redirectmetooffer[.]com,Redirect to card-theft page
+5,ip,20[.]74[.]155[.]156,Sending server
